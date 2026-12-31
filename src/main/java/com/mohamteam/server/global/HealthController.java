@@ -1,4 +1,4 @@
-package com.mohamteam.server;
+package com.mohamteam.server.global;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
