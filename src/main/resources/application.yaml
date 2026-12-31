@@ -1,6 +1,8 @@
 spring:
   application:
     name: moham-server
+  profiles:
+    default: dev
   config:
     import: optional:file:.env[.properties]
   datasource:
